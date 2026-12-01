@@ -1,5 +1,16 @@
 [
     {
+        "id": "00202",
+        "title": "Why New Workouts Can Throw Off Your Social Rhythm",
+        "category": "Human Experience",
+        "date": "2026-12-01",
+        "read_time": "5 min read",
+        "excerpt": "There you are, freshly back from a grueling new workout. Your legs feel like they’re made of rubber, your breathing is a bit off, and the mirror tells you.",
+        "image": "../assets/images/articles/00202.png",
+        "url": "00202.html",
+        "site_category": "behavior"
+    },
+    {
         "id": "00201",
         "title": "Why Spending Feels Great Before But Bad After",
         "category": "Human Experience",
