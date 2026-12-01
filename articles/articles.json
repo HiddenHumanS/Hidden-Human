@@ -1,5 +1,16 @@
 [
     {
+        "id": "00201",
+        "title": "Why Spending Feels Great Before But Bad After",
+        "category": "Human Experience",
+        "date": "2026-11-30",
+        "read_time": "5 min read",
+        "excerpt": "That flash of excitement the instant you decide to buy something you want feels electric. It hums beneath your skin. There is a rush of triumph, a sense.",
+        "image": "../assets/images/articles/00201.png",
+        "url": "00201.html",
+        "site_category": "body"
+    },
+    {
         "id": "00200",
         "title": "Why Your Voice Cracks More in Cold Weather Parties",
         "category": "Human Experience",
